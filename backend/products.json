@@ -1,0 +1,96 @@
+[
+  {
+    "id": 2,
+    "name": "Beef Stew",
+    "category": "Food",
+    "price": 120,
+    "cost": 80,
+    "quantity": 2,
+    "image": "",
+    "sold": 13
+  },
+  {
+    "id": 3,
+    "name": "Grilled Pork",
+    "category": "Food",
+    "price": 150,
+    "cost": 100,
+    "quantity": 9,
+    "image": "",
+    "sold": 1
+  },
+  {
+    "id": 4,
+    "name": "Breakfast",
+    "category": "Food",
+    "price": 80,
+    "cost": 50,
+    "quantity": 23,
+    "image": "",
+    "sold": 2
+  },
+  {
+    "id": 5,
+    "name": "Livers",
+    "category": "Food",
+    "price": 90,
+    "cost": 60,
+    "quantity": 18,
+    "image": ""
+  },
+  {
+    "id": 6,
+    "name": "Juice",
+    "category": "Drink",
+    "price": 40,
+    "cost": 20,
+    "quantity": 50,
+    "image": ""
+  },
+  {
+    "id": 7,
+    "name": "Burger",
+    "category": "Food",
+    "price": 100,
+    "cost": 60,
+    "quantity": 30,
+    "image": ""
+  },
+  {
+    "id": 8,
+    "name": "Mince Meat",
+    "category": "Food",
+    "price": 130,
+    "cost": 80,
+    "quantity": 12,
+    "image": ""
+  },
+  {
+    "id": 9,
+    "name": "Grilled Chicken",
+    "category": "Food",
+    "price": 140,
+    "cost": 90,
+    "quantity": 0,
+    "image": "",
+    "sold": 15
+  },
+  {
+    "id": 11,
+    "name": "salad",
+    "description": "veg",
+    "category": "food",
+    "price": 12,
+    "quantity": 7,
+    "sold": 5
+  },
+  {
+    "id": 12,
+    "name": "banana",
+    "description": "fruit",
+    "category": "snack",
+    "price": 6,
+    "quantity": 23,
+    "sold": 0
+  }
+]

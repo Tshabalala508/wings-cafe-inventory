@@ -1,0 +1,25 @@
+{
+  "name": "wings-backend",
+  "version": "1.0.0",
+  "description": "Backend for Wings Cafe Inventory System",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "inventory",
+    "wings",
+    "cafe",
+    "backend"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
